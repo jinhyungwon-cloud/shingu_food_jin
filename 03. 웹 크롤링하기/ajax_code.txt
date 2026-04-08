@@ -1,0 +1,101 @@
+l > li:eq(0) > a").attr("href"));
+				$(org).find(">a").attr("target",$("ul#gnb li."+v_menuno+" > ul > li:eq(0) > a").attr("target"));
+			}else{
+				$(org).find(">a").attr("href",$(org).find(">a").attr("href"));
+			}
+			setHref($("ul#gnb li."+v_menuno+" > ul > li:eq(0)"),org);
+		}
+	}
+}
+
+function login()
+{
+	$("#loginForm").attr("action","https://login.shingu.ac.kr");
+	$("#loginForm").submit();
+}
+
+$(function(){
+	$(document).on("click", "ul#gnb li, ul#rnb li:not(ul#rnb>li.child), .mSnb_menu li", function(){
+		setHref($(this),$(this));
+	});
+	
+	$(document).on("click", "nav#snb li", function(){
+		setSnbHref($(this),$(this));
+	});
+	
+	$(document).on("click", ".btn_topSearch", function(){
+		ifrSiteMapPop('SearchPop','/cms/FR_CON/SearchPop.do');
+	});
+	$(document).on("click", ".btn_topSitemap", function(){
+		ifrSiteMapPop('SitePop','/cms/FR_CON/SiteMapPop.do?SGN=2&SN=2');
+	});
+});
+
+</script>
+<div id="header">
+	<header>
+		<h1>
+			<a href="https://www.shingu.ac.kr" title="신구대학교 로고">
+				<img src="/ajaxfile/CMN_SVC/FileView.do?GBN=X01&SITE_GROUP_NO=2&SITE_NO=2" alt="신구대학교" />
+			</a>
+		</h1>
+		<div id="gnb_dim"></div>
+		<nav>
+			<p>
+				<span>
+					
+						
+						
+							<a href="#;" onclick="login()" title="로그인">로그인</a>
+						
+					
+					<a href="https://login.shingu.ac.kr" target="_blank" title="새창열림" >종합정보시스템</a>
+					<a href="#;" class="btn_topSitemap" title="사이트맵  팝업">사이트맵</a>
+				</span>
+				<a href="https://english.shingu.ac.kr/index.do" target="_blank" id="btn_lan2" title="새창열림">ENG</a>
+				<button id="btn_close">메뉴닫기</button>
+			</p>
+			<ul id="gnb">
+	            
+		           	<li class="child 10" >
+						<a  href="/cms/FR_CON/index.do?MENU_ID=10        " title="" data-sub="Y" target="_self" >
+						
+						
+						
+							대학소개
+							
+						
+						
+						</a>
+		           		
+			           		<div>
+			           		<p><b>대학소개</b></p>
+							
+			           		<ul class="menuM">
+			           		
+			           		<li class="child  20">
+			           			<a href="/cms/FR_CON/index.do?MENU_ID=20        " title="" data-sub="Y" target="_self" >신구비전2030</a>
+			           			
+			           			<ul class="menuS">
+			           			
+			           			<li class="">
+			           				<a href="/cms/FR_CON/index.do?MENU_ID=30        " title="" data-sub="Y"  target="_self" >신구비전2030</a>
+			           				
+			           			</li>
+			           			
+			           			<li class="">
+			           				<a href="/cms/FR_CON/index.do?MENU_ID=40        " title="" data-sub="Y"  target="_self" >건학이념</a>
+			           				
+			           			</li>
+			           			
+			           			<li class="">
+			           				<a href="/cms/FR_CON/index.do?MENU_ID=50        " title="" data-sub="Y"  target="_self" >비전 달성 로드맵</a>
+			           				
+			           			</li>
+			           			
+			           			<li class="">
+			           				<a href="/cms/FR_CON/index.do?MENU_ID=60        " title="" data-sub="Y"  target="_self" >전략체계도</a>
+			           				
+			           			</li>
+			           			
+			           		
